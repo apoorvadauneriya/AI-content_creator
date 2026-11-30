@@ -1,0 +1,5 @@
+.env
+git rm -r --cached --ignore-unmatch '*.env'
+git add .gitignore
+git commit -m "Ignore .env file"
+git check-ignore -v AI_Content_Generator/.env
